@@ -1,0 +1,109 @@
+{
+  "schema": 1,
+  "remote_url": "https://runyxclient.vercel.app/launcher/catalog.json",
+  "news_url": "https://runyxclient.vercel.app/launcher/news.json",
+  "update_url": "https://runyxclient.vercel.app/launcher/latest.json",
+  "sync_url": "https://mlbclient-sync.vercel.app/api",
+  "links": {
+    "website": "https://runyxclient.vercel.app/",
+    "discord": "https://discord.gg/UBTAQNDxPe",
+    "bugs": ""
+  },
+  "versions": [
+    {
+      "minecraft": "26.4",
+      "loader": "0.20.1",
+      "fabric_api": "0.169.3+26.4",
+      "java": 25,
+      "client": {
+        "version": "1.1.3",
+        "file": "RunyxClient.jar",
+        "dir": "26.4",
+        "sha256": "e023d7abf308d022ce02d411badc01b70ac9fdf684ed009dd3c3b81fe9914395",
+        "size": 12699351
+      },
+      "performance": {
+        "version": "0.1.0",
+        "file": "runyx-performance-mc26.4-0.1.0.jar",
+        "sha256": "7122aeec5ae74bf902b99376e8651bbdfc4c654058c5e3f4495b24d450938616",
+        "size": 66857
+      }
+    },
+    {
+      "minecraft": "26.3",
+      "loader": "0.20.1",
+      "fabric_api": "0.165.0+26.3",
+      "java": 25,
+      "client": {
+        "version": "1.1.3",
+        "file": "RunyxClient.jar",
+        "dir": "26.3",
+        "sha256": "cefedfe33e147ea5dfcf66778fb16b5b2e844e09f9e43ff0f172b9a6a1d6136d",
+        "size": 12697337
+      },
+      "performance": {
+        "version": "0.1.0",
+        "file": "runyx-performance-mc26.3-0.1.0.jar",
+        "sha256": "1d02b06da00781572d3efd1cc9727600eeef3ff134cc4d623b1f88aa079cfa1f",
+        "size": 66856
+      }
+    },
+    {
+      "minecraft": "26.2",
+      "loader": "0.20.1",
+      "fabric_api": "0.161.0+26.2",
+      "java": 25,
+      "client": {
+        "version": "1.1.3",
+        "file": "RunyxClient.jar",
+        "dir": "26.2",
+        "sha256": "db3445f6c88a6e081d95778eec4559035b8c9a3812838483a7df2ab7d67852fd",
+        "size": 12697242
+      },
+      "performance": {
+        "version": "0.1.0",
+        "file": "runyx-performance-mc26.2-0.1.0.jar",
+        "sha256": "582f9f9e8109b463ae3ac9144fc0b616b47e07539d9cb1333b3f51b2f3768b1c",
+        "size": 67419
+      }
+    },
+    {
+      "minecraft": "26.1.2",
+      "loader": "0.20.1",
+      "fabric_api": "0.155.3+26.1.2",
+      "java": 25,
+      "client": {
+        "version": "1.1.3",
+        "file": "RunyxClient.jar",
+        "dir": "26.1.2",
+        "sha256": "0c57508be2875edcdcf13f8e918adf60fdb9046d6e4261d430338bdd83680a50",
+        "size": 12695034
+      },
+      "performance": {
+        "version": "0.1.0",
+        "file": "runyx-performance-mc26.1.2-0.1.0.jar",
+        "sha256": "f0c791a2ab330c3d9021c67148870827540f0140d11c7567fd6fc9bd795343af",
+        "size": 67730
+      }
+    },
+    {
+      "minecraft": "1.21.11",
+      "loader": "0.20.1",
+      "fabric_api": "0.141.6+1.21.11",
+      "java": 21,
+      "client": {
+        "version": "1.1.3",
+        "file": "RunyxClient.jar",
+        "dir": "1.21.11",
+        "sha256": "0dab8b8db85b88fe0305f871d60acd3c4f51cc22891234a0f4bf3d8cb6998908",
+        "size": 12682437
+      },
+      "performance": {
+        "version": "0.1.0",
+        "file": "runyx-performance-mc1.21.11-0.1.0.jar",
+        "sha256": "68407354e45cec7a4bb1d0ae1fea01ec629409a71e890e8a1f26997c2371fd89",
+        "size": 67833
+      }
+    }
+  ]
+}

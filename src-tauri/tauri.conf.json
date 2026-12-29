@@ -1,0 +1,94 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Runyx Launcher",
+  "version": "1.1.4",
+  "identifier": "dev.mlbclient.launcher",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:1420",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "label": "main",
+        "title": "Runyx Launcher",
+        "width": 1180,
+        "height": 720,
+        "minWidth": 980,
+        "minHeight": 620,
+        "decorations": false,
+        "transparent": false,
+        "center": true,
+        "backgroundColor": "#0b0808"
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; img-src 'self' data: https://crafatar.com https://mc-heads.net https://mlbclient-sync.vercel.app https://cdn.modrinth.com https://media.forgecdn.net; style-src 'self' 'unsafe-inline'; font-src 'self' data:; connect-src 'self' ipc: http://ipc.localhost https://runyxclient.vercel.app https://mlbclient.vercel.app"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": [
+      "nsis",
+      "deb",
+      "appimage"
+    ],
+    "publisher": "Mooncrest Group",
+    "copyright": "Mooncrest Group",
+    "category": "Game",
+    "shortDescription": "Launcher for Runyx Client, a Fabric client for Minecraft",
+    "longDescription": "Installs, updates and launches Runyx Client for Minecraft.",
+    "icon": [
+      "icons/32x32.png",
+      "icons/128x128.png",
+      "icons/128x128@2x.png",
+      "icons/icon.png",
+      "icons/icon.ico"
+    ],
+    "resources": {
+      "resources/catalog.json": "catalog.json",
+      "resources/runyxclient/": "runyxclient/",
+      "resources/performance/": "performance/"
+    },
+    "windows": {
+      "webviewInstallMode": {
+        "type": "downloadBootstrapper"
+      },
+      "nsis": {
+        "installMode": "currentUser",
+        "languages": [
+          "English",
+          "German"
+        ],
+        "displayLanguageSelector": false,
+        "installerHooks": "./nsis-hooks.nsh"
+      }
+    },
+    "linux": {
+      "deb": {
+        "depends": [
+          "libwebkit2gtk-4.1-0",
+          "libgtk-3-0"
+        ]
+      },
+      "appimage": {
+        "bundleMediaFramework": false
+      }
+    },
+    "createUpdaterArtifacts": true
+  },
+  "plugins": {
+    "updater": {
+      "pubkey": "dW50cnVzdGVkIGNvbW1lbnQ6IG1pbmlzaWduIHB1YmxpYyBrZXk6IDUwRTk0MjdDMjUxRDMwQjgKUldTNE1CMGxmRUxwVUtBUnpzeEtGRFNvVE5taUVkUkdjaDVPQ1RMUi8yQXpwd1JnZjQrMitPZ2MK",
+      "endpoints": [
+        "https://runyxclient.vercel.app/launcher/update.json",
+        "https://mlbclient.vercel.app/launcher/update.json"
+      ],
+      "windows": {
+        "installMode": "passive"
+      }
+    }
+  }
+}
