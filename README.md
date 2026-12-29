@@ -95,7 +95,10 @@ existing installations keep their accounts, settings and worlds.
 
 ## License
 
-No license has been chosen yet, so all rights are reserved.
+Copyright (c) 2026 Emberlynx Group. All rights reserved.
+
+You may read the code, learn from it and build the launcher for yourself. You may not publish it, sell it or use its
+code, artwork or name in another product without permission. The full text is in [LICENSE](LICENSE).
 
 Made by Emberlynx Group. Runyx Client is not an official Minecraft product and is not approved by or associated with
 Mojang or Microsoft.
